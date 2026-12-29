@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "myclient",
+  "version": "0.3.0",
+  "name": "Daddy Client",
+  "environment": "client",
+  "entrypoints": { "client": ["myclient.MyClient"] },
+  "jars": [{ "file": "META-INF/jars/lyricsoverlay-1.0.0.jar" }],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*" }
+}
